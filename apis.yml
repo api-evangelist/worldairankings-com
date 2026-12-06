@@ -1,0 +1,29 @@
+aid: worldairankings-com
+name: World AI Rankings
+description: 'World AI Rankings is a company surfaced via the API Evangelist harvest backlog (source:
+  new-submission) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/worldairankings-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-06'
+modified: '2026-12-06'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://worldairankings.com
+- type: Documentation
+  url: https://worldairankings.com/api-docs/
+x-submission-notes: 'Free public API, no key or sign-up. Two endpoints on https://api.worldairankings.com:
+  /export.json (the full daily ranking of about 2,100 open-source AI models and projects, ranked on Hugging
+  Face, GitHub, PyPI and npm usage data) and /badge/{slug}.svg (live rank badges). OpenAPI 3.1: https://worlda'
+x-submission-probe: 2026-12-06 root 200 1673, invented path 404, docs 200
